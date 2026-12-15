@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chinmay Ram Kodali — Game, Level &amp; Environment Designer</title>
-<meta name="description" content="Level and environment designer focused on player flow, pacing and atmosphere. 5 Unity titles, 120K+ views on itch.io, Xbox DAP selectee.">
+<title>Chinmay Ram Kodali — Level &amp; Game Designer</title>
+<meta name="description" content="Level and game designer focused on player flow, pacing and atmosphere. Four released Unity games, one game jam project, Xbox DAP selectee.">
 <meta name="theme-color" content="#0c0f14">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -57,7 +57,7 @@ h1 em{font-style:normal;color:var(--em);text-shadow:0 0 28px rgba(91,140,255,.5)
 @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 /* stats + marquee */
 .stats{display:grid;grid-template-columns:repeat(2,1fr);border-block:1px solid var(--line);background:var(--bg2);position:relative;z-index:2}
-@media(min-width:800px){.stats{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:800px){.stats{grid-template-columns:repeat(4,1fr)}}
 .stats div{padding:26px 20px;border-right:1px solid var(--line);text-align:center}
 .stats b{display:block;font:700 clamp(32px,5vw,52px)/1 'Barlow Condensed';color:var(--em)}
 .stats span{color:var(--dim)}
@@ -81,6 +81,15 @@ h1 em{font-style:normal;color:var(--em);text-shadow:0 0 28px rgba(91,140,255,.5)
 .body li{color:var(--dim);font-size:14.5px;padding-left:18px;position:relative;margin-bottom:8px}.body li:before{content:'▸';position:absolute;left:0;color:var(--em);font-size:11px;top:3px}
 .st{color:var(--em2);margin-bottom:18px}.st b{font-weight:500}
 .pl{display:inline-flex;gap:8px;text-decoration:none;border:1px solid var(--em);color:var(--em);padding:10px 18px;transition:.25s}.pl:hover{background:var(--em);color:#031018}
+/* level layouts */
+.lay{margin:-10px 0 34px;border:1px solid var(--line);background:var(--pan);padding:10px}
+.lay a{display:block;background:#000}
+.lay img{width:100%;display:block}
+.lay figcaption{color:var(--dim);font-size:14px;padding:14px 8px 6px}
+.lay figcaption b{color:var(--em2);font:500 11px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:6px}
+.shots{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.shots figure a{display:block;background:#a9d1fb}
+.shots figcaption{padding:10px 4px 0;font-size:13px}
 /* about / exp / generic */
 .g2{display:grid;gap:44px}@media(min-width:900px){.g2{grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}}
 .ph{position:relative;padding:10px;border:1px solid var(--line);background:var(--pan)}.ph img{width:100%;display:block;filter:saturate(.85) contrast(1.05)}
@@ -119,7 +128,7 @@ footer{padding:28px 6vw;border-top:1px solid var(--line);display:flex;justify-co
   <span class="open mono"><i></i>Open to work</span>
   <button id="tg" aria-label="Menu">☰</button>
   <div class="links mono" id="lk">
-    <a href="#work">Projects</a><a href="#about">About</a><a href="#exp">Experience</a><a href="#skills">Skills</a><a href="#wip">In Dev</a><a href="#edu">Education</a><a href="#contact">Contact</a>
+    <a href="#work">Projects</a><a href="#concepts">Concepts</a><a href="#about">About</a><a href="#exp">Experience</a><a href="#skills">Skills</a><a href="#wip">In Dev</a><a href="#edu">Education</a><a href="#contact">Contact</a>
   </div>
 </nav>
 
@@ -128,23 +137,22 @@ footer{padding:28px 6vw;border-top:1px solid var(--line);display:flex;justify-co
   <div class="hc">
     <div class="role mono" id="role">Level Designer</div>
     <h1>Designing<br>spaces players <em>feel</em></h1>
-    <p class="sub">Level &amp; environment designer shaping player flow, pacing, and atmosphere across genres. Five Unity titles shipped, 120K+ views on itch.io, and <b>Sermon</b> selected for Microsoft's Xbox Developer Acceleration Program.</p>
+    <p class="sub">Level and game designer focused on player flow, pacing and environmental storytelling. Four released Unity games and one game jam project. <b>Sermon</b> was selected for Microsoft's Xbox Developer Acceleration Program in 2025. Open to any genre.</p>
     <div class="cta"><a href="#work" class="btn s mono">View Projects ↓</a><a href="assets/Resume.pdf" target="_blank" class="btn mono">Résumé ↗</a></div>
   </div>
   <span class="scroll mono">Scroll</span>
 </header>
 
 <div class="stats">
-  <div><b data-t="5">5</b><span class="mono">Titles shipped</span></div>
-  <div><b data-t="120000" data-s="K+">120K+</b><span class="mono">itch.io views</span></div>
+  <div><b data-t="4">4</b><span class="mono">Games released</span></div>
   <div><b data-t="20800" data-s="K+">20.8K+</b><span class="mono">Downloads</span></div>
   <div><b>DAP</b><span class="mono">Xbox selectee 2025</span></div>
-  <div><b>Unity</b><span class="mono">3D engine</span></div>
+  <div><b>Unity</b><span class="mono">Main engine</span></div>
 </div>
 <div class="mq mono"><div>Level Design<i>✦</i>Environmental Storytelling<i>✦</i>Atmosphere<i>✦</i>Gameplay Pacing<i>✦</i>Grey Boxing<i>✦</i>Lighting &amp; Fog<i>✦</i>Player Flow<i>✦</i>Rapid Prototyping<i>✦</i>Level Design<i>✦</i>Environmental Storytelling<i>✦</i>Atmosphere<i>✦</i>Gameplay Pacing<i>✦</i>Grey Boxing<i>✦</i>Lighting &amp; Fog<i>✦</i>Player Flow<i>✦</i>Rapid Prototyping<i>✦</i></div></div>
 
 <section id="work"><div class="wrap">
-  <div class="kick mono">Shipped games</div><h2 class="title rv">Playable proof</h2>
+  <div class="kick mono">Projects</div><h2 class="title rv">Released games</h2>
 
   <article class="case rv">
     <div class="media" data-n="01 / SERMON"><video controls muted playsinline preload="metadata"><source src="assets/sermon.mp4" type="video/mp4"></video></div>
@@ -152,12 +160,16 @@ footer{padding:28px 6vw;border-top:1px solid var(--line);display:flex;justify-co
       <h3 class="ct">Sermon</h3>
       <div class="chips mono"><span class="hl">Xbox DAP selected</span><span>Team project</span><span>Horror · Atmosphere &amp; flow</span><span>Unity 3D</span><span>2025</span></div>
       <p class="desc">Sleep-paralysis inspired first-person horror.</p>
-      <p class="mono" style="color:var(--dim);margin-bottom:14px;font-size:10.5px">Level &amp; Environment Designer · Team: Vinil (Game Designer &amp; Programmer)</p>
+      <p class="mono" style="color:var(--dim);margin-bottom:14px;font-size:10.5px">My role: level &amp; environment design · Vinil: game design &amp; programming</p>
       <ul><li>Designed full level layouts and player flow for slow-burn, sleep-paralysis-inspired tension</li><li>Used lighting, fog, shadows, and prop composition to build surreal dread</li><li>Built environmental storytelling to support a dreamlike, psychological narrative</li><li>Committed level and environment updates independently in a shared GitHub repository</li></ul>
-      <div class="st mono"><b data-t="59200">59,200</b>+ views · <b data-t="11800">11,800</b>+ downloads</div>
+      <div class="st mono"><b data-t="11800">11,800</b>+ downloads</div>
       <a class="pl mono" href="https://troj4nblazing.itch.io/sermon" target="_blank" rel="noopener">Play on itch.io →</a>
     </div>
   </article>
+  <figure class="lay rv">
+    <a href="assets/sermon-layout.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/sermon-layout.png" alt="Sermon 2D level layout showing the ground, first, second and third floors"></a>
+    <figcaption><b>Sermon · 2D level layout</b>Four floors, drawn in Figma before building the level in Unity. Red marks stairs and locked doors. The ground floor leads up to two flats with locked apartments, and the route ends at the third-floor public bathroom.</figcaption>
+  </figure>
 
   <article class="case rev rv">
     <div class="media" data-n="02 / OBLATION"><img loading="lazy" src="assets/Oblation.png" alt="Oblation"></div>
@@ -165,12 +177,16 @@ footer{padding:28px 6vw;border-top:1px solid var(--line);display:flex;justify-co
       <h3 class="ct">Oblation</h3>
       <div class="chips mono"><span>Team project</span><span>Horror · Spatial storytelling</span><span>Unity 3D</span><span>2026</span></div>
       <p class="desc">Horror about loyalty, grief, and the irreversible cost of trying to fix the past through ritual.</p>
-      <p class="mono" style="color:var(--dim);margin-bottom:14px;font-size:10.5px">Level &amp; Environment Designer · Team: Vinil (Game Designer &amp; Programmer)</p>
+      <p class="mono" style="color:var(--dim);margin-bottom:14px;font-size:10.5px">My role: level &amp; environment design · Vinil: game design &amp; programming</p>
       <ul><li>Designed level layouts and player flow around loss, grief, and ritual</li><li>Placed boundaries, walls, and props to create familiar-yet-uneasy domestic spaces</li><li>Structured spaces to support intimate dialogue, ritual mechanics, and guilt-driven pacing</li><li>Curated lighting, prop composition, and atmosphere alongside the programmer</li></ul>
-      <div class="st mono"><b data-t="17500">17,500</b>+ views · <b data-t="2740">2,740</b>+ downloads</div>
+      <div class="st mono"><b data-t="2740">2,740</b>+ downloads</div>
       <a class="pl mono" href="https://troj4nblazing.itch.io/oblation" target="_blank" rel="noopener">Play on itch.io →</a>
     </div>
   </article>
+  <figure class="lay rv">
+    <a href="assets/oblation-layout.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/oblation-layout.png" alt="Oblation 2D level layout showing the apartment and the basement with the ritual room"></a>
+    <figcaption><b>Oblation · 2D level layout</b>The apartment (kitchen, hall, empty room, bathroom) connects to the basement door, which leads down to the ritual room. Arrows show the intended player path.</figcaption>
+  </figure>
 
   <article class="case rv">
     <div class="media" data-n="03 / SEPTEM"><img loading="lazy" src="assets/Septem The Preparation.png" alt="Septem: The Preparation"></div>
@@ -178,9 +194,9 @@ footer{padding:28px 6vw;border-top:1px solid var(--line);display:flex;justify-co
       <h3 class="ct">Septem: The Preparation</h3>
       <div class="chips mono"><span>Team project</span><span>Horror · Pacing &amp; pathing</span><span>Unity 3D</span><span>2026</span></div>
       <p class="desc">Short horror built on atmosphere, implication, and storytelling through ordinary spaces.</p>
-      <p class="mono" style="color:var(--dim);margin-bottom:14px;font-size:10.5px">Level &amp; Environment Designer · Team: Vinil (Game Designer), Sushant (Programmer)</p>
+      <p class="mono" style="color:var(--dim);margin-bottom:14px;font-size:10.5px">My role: level &amp; environment design · Vinil: game design · Sushant: programming</p>
       <ul><li>Designed level layouts and pathing for subtle tension in ordinary, charged spaces</li><li>Revealed narrative through clues, implication, and prop placement</li><li>Handled scene composition for a seamless, immersive exploration loop</li></ul>
-      <div class="st mono"><b data-t="34300">34,300</b>+ views · <b data-t="4081">4,081</b>+ downloads</div>
+      <div class="st mono"><b data-t="4081">4,081</b>+ downloads</div>
       <a class="pl mono" href="https://troj4nblazing.itch.io/thepreparation" target="_blank" rel="noopener">Play on itch.io →</a>
     </div>
   </article>
@@ -190,7 +206,7 @@ footer{padding:28px 6vw;border-top:1px solid var(--line);display:flex;justify-co
     <div class="body">
       <h3 class="ct">Housebound</h3>
       <div class="chips mono"><span class="hl">Solo release</span><span>Built in 2 days</span><span>PSX-style first-person horror</span><span>Unity 3D</span><span>Windows · ~10 min</span><span>Released Jun 2025</span></div>
-      <p class="mono" style="color:var(--dim);margin-bottom:14px;font-size:10.5px">Solo Developer — Game Designer &amp; Level Designer</p>
+      <p class="mono" style="color:var(--dim);margin-bottom:14px;font-size:10.5px">My role: everything, solo, in 2 days</p>
       <p class="desc">First-person psychological horror built solo in two days.</p>
       <ul><li>Delivered concept, level design, lighting, UI, and release end-to-end</li><li>Designed the gameplay loop, AI behaviour, event sequencing, and HUD interactions</li></ul>
       <a class="pl mono" href="https://arcadian-xp.itch.io/housebound" target="_blank" rel="noopener">Play on itch.io →</a>
@@ -203,26 +219,49 @@ footer{padding:28px 6vw;border-top:1px solid var(--line);display:flex;justify-co
       <h3 class="ct">The Pursuit of Happiness</h3>
       <div class="chips mono"><span class="hl">Global Game Jam · 48h</span><span>Team project</span><span>Chase horror</span><span>2024</span></div>
       <p class="desc">Intense psychological chase horror built in 48 hours with a team.</p>
-      <p class="mono" style="color:var(--dim);margin-bottom:14px;font-size:10.5px">Game, Level &amp; Environment Designer · Ashish (Game Designer), Bhavesh (Programmer), Sameer (UI/UX)</p>
+      <p class="mono" style="color:var(--dim);margin-bottom:14px;font-size:10.5px">My role: game, level &amp; environment design · Ashish: game design · Bhavesh: programming · Sameer: UI/UX</p>
       <ul><li>Designed the full maze layout and obstacle placement for tension and player flow</li><li>Controlled atmosphere with fog, lighting, and pacing for suspense</li><li>Created a promotional video showcasing gameplay highlights</li></ul>
     </div>
   </article>
+</div></section>
+
+<section id="concepts"><div class="wrap">
+  <div class="kick mono">Design concepts</div><h2 class="title rv">Beyond horror</h2>
+
+  <article class="case rv">
+    <div class="media" data-n="MAKE 10 MATCH"><img loading="lazy" src="assets/make10-1-title.png" alt="Make 10 Match title screen in mobile, desktop and tablet layouts"></div>
+    <div class="body">
+      <h3 class="ct">Make 10 Match</h3>
+      <div class="chips mono"><span class="hl">Design concept</span><span>Kids educational puzzle</span><span>Figma · UI/UX</span><span>Static screens</span></div>
+      <p class="desc">A number game for children: find two numbers that add up to 10. Designed as a full screen flow in Figma.</p>
+      <ul><li>Designed the full screen flow: title, level select, gameplay and results</li><li>Designed responsive layouts for mobile, tablet and desktop</li><li>Designed feedback states: wrong-answer response, hint character, star ratings and locked levels</li></ul>
+    </div>
+  </article>
+  <figure class="lay rv">
+    <div class="shots">
+      <figure><a href="assets/make10-2-levels.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/make10-2-levels.png" alt="Make 10 Match level select with star ratings and a locked level"></a><figcaption>Level select with star ratings and a locked level.</figcaption></figure>
+      <figure><a href="assets/make10-3-gameplay.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/make10-3-gameplay.png" alt="Make 10 Match gameplay screen"></a><figcaption>Gameplay: pick two numbers that make 10.</figcaption></figure>
+      <figure><a href="assets/make10-4-feedback.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/make10-4-feedback.png" alt="Make 10 Match wrong-answer feedback state"></a><figcaption>Wrong-answer state with a hint from the cat.</figcaption></figure>
+      <figure><a href="assets/make10-5-results.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/make10-5-results.png" alt="Make 10 Match results screen"></a><figcaption>Results screen with score and next steps.</figcaption></figure>
+    </div>
+  </figure>
 </div></section>
 
 <section id="about" style="background:var(--bg2)"><div class="wrap g2">
   <div class="ph rv"><img loading="lazy" src="assets/Chinmay.jpg" alt="Chinmay Ram Kodali"></div>
   <div class="txt rv">
     <div class="kick mono">About</div><h2 class="title" style="margin-bottom:22px">Designing the<br>player’s journey</h2>
-    <p>Game and level designer with shipped titles on PC and itch.io. <strong>Sermon was selected for Microsoft's Xbox Developer Acceleration Program (DAP)</strong>, recognition awarded to high-potential indie titles.</p>
-    <p>I design level layouts, pacing, and environmental storytelling, with a proven strength in building mood and tension that carries across genres. I work across the full pipeline from concept and GDD to production and release, solo and in teams, and I'm currently pursuing an MCA with an AR/VR game development elective.</p>
+    <p>Game and level designer with released titles on PC and itch.io. <strong>Sermon was selected for Microsoft's Xbox Developer Acceleration Program (DAP) in 2025.</strong></p>
+    <p>I design level layouts, pacing, and environmental storytelling, and I build mood and tension through space. I work across the full pipeline from concept and GDD to production and release, solo and in teams, and I'm currently pursuing an MCA with an AR/VR game development elective.</p>
     <p>Unity is my main engine. I'm also learning <strong>Unreal Engine</strong> (level blockout with its shape tools) and <strong>Roblox Studio</strong> (lighting and asset integration) to take the same level design thinking onto more platforms.</p>
+    <p>My released games are horror, but I'm interested in other genres and I'm building a Roblox obby to show that.</p>
     <div class="cred mono"><span>Xbox DAP 2025</span><span>IDZ Digital intern</span><span>Hyderabad, India</span></div>
   </div>
 </div></section>
 
 <section id="exp"><div class="wrap">
   <div class="kick mono">Experience</div><h2 class="title rv">Work history</h2>
-  <div class="banner rv">Microsoft <b>Xbox Developer Acceleration Program (DAP)</b>: Sermon selected as a high-potential indie title, 2025.</div>
+  <div class="banner rv">Microsoft <b>Xbox Developer Acceleration Program (DAP)</b>: Sermon selected, 2025.</div>
   <div class="tl rv"><div class="mono">Feb 2026 — Jun 2026 · Remote</div><h3>Game Designer Intern</h3><div class="o mono">IDZ Digital</div>
     <ul class="body" style="padding:0"><li>Designed and prototyped horror game concepts as the studio expanded into the horror genre</li><li>Contributed to level layouts, atmosphere design, gameplay pacing, and environmental storytelling</li><li>Collaborated with developers and artists to turn design intent into playable builds</li></ul>
     <div class="cert"><img loading="lazy" src="assets/IDZ_Certificate.jpeg" alt="IDZ Digital internship certificate"></div>
@@ -235,7 +274,7 @@ footer{padding:28px 6vw;border-top:1px solid var(--line);display:flex;justify-co
     <div class="tx"><span class="mono">Game design</span><div><i>Level Design</i><i>Game Design</i><i>Gameplay Pacing</i><i>Grey Boxing</i><i>Rapid Prototyping</i><i>GDD</i></div></div>
     <div class="tx"><span class="mono">Atmosphere</span><div><i>Environmental Storytelling</i><i>Atmosphere Building</i><i>Lighting</i><i>Prop Composition</i></div></div>
     <div class="tx"><span class="mono">Unity 3D</span><div><i>Scene Layout</i><i>Lighting</i><i>Fog</i><i>Particles</i><i>Post-Processing</i></div></div>
-    <div class="tx learn"><span class="mono">Learning</span><div><i>Unreal Engine · Level Blockout (Shape Tools)</i><i>Roblox Studio · Lighting</i><i>Roblox Studio · Asset Integration</i></div></div>
+    <div class="tx learn"><span class="mono">Learning</span><div><i>Unreal Engine (level blockout)</i><i>Roblox Studio (lighting, asset integration)</i></div></div>
     <div class="tx"><span class="mono">Tools</span><div><i>GitHub</i><i>Graphic, Photo &amp; Video Editing</i></div></div>
     <div class="tx"><span class="mono">Languages</span><div><i>English — Fluent</i><i>Telugu — Fluent</i><i>Hindi — Intermediate</i></div></div>
   </div>
@@ -244,10 +283,8 @@ footer{padding:28px 6vw;border-top:1px solid var(--line);display:flex;justify-co
 <section id="wip"><div class="wrap">
   <div class="kick mono">In development</div><h2 class="title rv">Active builds</h2>
   <div class="wip rv">
-    <div class="wc"><div class="wm"><b class="mono">In progress</b></div><div class="wb"><h3>Roblox Parkour</h3><p>Obby built in Roblox Studio with store assets, packages, and AI-assisted scripts. Currently fixing server optimization issues.</p></div></div>
-    <div class="wc"><div class="wm"><b class="mono">In progress</b><video muted loop autoplay playsinline preload="metadata"><source src="assets/mothers_whisper.mp4" type="video/mp4"></video></div><div class="wb"><h3>Fragments of Dread: Mother's Whisper</h3><p>Solo PSX-style horror, Episode 1. Exploration-driven with multiple endings.</p></div></div>
-    <div class="wc"><div class="wm"><b class="mono">In progress</b></div><div class="wb"><h3>Fragments of Dread: Burger Piz</h3><p>Horror with AI voice mimicry and dynamic environment shifts.</p></div></div>
-    <div class="wc"><div class="wm"><b class="mono">In progress</b></div><div class="wb"><h3>Ward 13</h3><p>Atmospheric hospital horror built on psychological tension.</p></div></div>
+    <div class="wc"><div class="wm"><b class="mono">In progress</b></div><div class="wb"><h3>Roblox Parkour</h3><p>Obby built in Roblox Studio.</p></div></div>
+    <div class="wc"><div class="wm"><b class="mono">In progress</b><video muted loop autoplay playsinline preload="metadata"><source src="assets/mothers_whisper.mp4" type="video/mp4"></video></div><div class="wb"><h3>Fragments of Dread: Mother's Whisper</h3><p>Solo PSX-style horror with multiple endings.</p></div></div>
   </div>
 </div></section>
 
@@ -263,7 +300,7 @@ footer{padding:28px 6vw;border-top:1px solid var(--line);display:flex;justify-co
 <section id="contact" class="contact"><div class="wrap">
   <div class="kick mono">Contact</div>
   <h2 class="rv">Let's build something <em>players remember.</em></h2>
-  <p class="rv" style="color:var(--dim);max-width:500px;margin-bottom:34px">Open to full-time, contract, and freelance level and game design roles across genres.</p>
+  <p class="rv" style="color:var(--dim);max-width:500px;margin-bottom:34px">Open to full-time, contract and freelance level and game design roles.</p>
   <div class="cl rv"><a href="mailto:kodalichinmayram@gmail.com">kodalichinmayram@gmail.com</a><a href="tel:+919494673546">+91 94946 73546</a><a href="https://www.linkedin.com/in/kodali-chinmay-ram-659966370" target="_blank" rel="noopener">LinkedIn ↗</a><a href="assets/Resume.pdf" target="_blank">Résumé ↗</a></div>
 </div></section>
 <footer class="mono"><span>© 2026 Chinmay Ram Kodali</span><span>Hyderabad, India</span></footer>
